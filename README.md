@@ -1,2 +1,10 @@
 # Interrupt-Driven-LED-Sequencer
-Designed an interrupt-driven LED sequencer using an external button interrupt and an LFSR random number generator.
+Explores real-time interrupt-driven design:
+
+- NVIC + GPIO configured for button-triggered ISR.
+
+- Linear feedback shift register generates pseudo-random sequences.
+
+- ISR dynamically updates LEDs.
+
+- Demonstrates event-driven programming in ARM assembly.
